@@ -2,7 +2,12 @@
 
 Bienvenue ! Ce dépôt contient les exercices pratiques (*katas*) pour découvrir la programmation en Python avec des outils professionnels.
 
-> **Pour débuter en Python :** [Apprenez les bases du langage Python (OpenClassrooms)](https://openclassrooms.com/fr/courses/7168871-apprenez-les-bases-du-langage-python) — cours gratuit en français. Suivre **uniquement les parties 1 et 2** (variables, conditions, boucles et fonctions ; la partie 3 est optionnelle et n'est pas nécessaire pour les katas).
+> **Pour débuter en Python :** [Un zeste de Python (Zeste de Savoir)](https://zestedesavoir.com/tutoriels/2514/un-zeste-de-python/) — cours gratuit en français, **sans inscription**.
+> À lire avant les katas (inutile de suivre le chapitre *Installation*, votre environnement est déjà prêt) :
+> - **Partie 1 (chapitres 3–4)** : utiliser l'interpréteur `python` et exécuter un fichier.
+> - **Partie 2** : variables, types et interactions (`print`, `input`).
+> - **Partie 3** : conditions (`if`/`elif`/`else`), listes, boucles `for` et `while`.
+> - **Partie 5 (chapitres 1–3)** : fonctions (`def`, paramètres, `return`).
 
 ## 1. Installer l'environnement (une seule fois)
 
@@ -29,7 +34,16 @@ Bienvenue ! Ce dépôt contient les exercices pratiques (*katas*) pour découvri
 
 > **Astuce lecture :** pour afficher un fichier `.md` (comme celui-ci) de façon lisible dans VS Code, appuyer sur `Ctrl + Shift + V`.
 
-## 2. Comment travailler sur un kata
+## 2. Pratiquer le tutoriel dans VS Code
+
+Inutile de suivre le chapitre *Installation* du tutoriel : votre environnement est déjà prêt. Pour tester les exemples et exercices du cours directement dans VS Code :
+
+- **Avec l'interpréteur interactif (`>>>`)** : ouvrir le terminal intégré de VS Code (*Terminal → Nouveau terminal*) et lancer `python` (taper `exit()` pour quitter).
+- **Avec un fichier Python** : créer un fichier d'essai (par exemple `essai.py`), écrire votre code, puis appuyer sur **`F5`** pour l'exécuter dans le terminal. *(On peut aussi le lancer avec `python essai.py`.)*
+
+*(Si `python` n'est pas reconnu dans un terminal externe, utiliser `pixi run uv run python` à la place.)*
+
+## 3. Comment travailler sur un kata
 
 Chaque dossier dans `katas/` contient :
 - `README.md` : l'énoncé du problème.
@@ -42,6 +56,6 @@ Commandes utiles dans le terminal (ou via le menu *Terminal → Exécuter la tâ
 - Exécuter ou déboguer un fichier : ouvrir le fichier `.py` et appuyer sur `F5`.
 - Lancer ou déboguer les tests visuellement : ouvrir le panneau **Testing** (icône fiole dans la barre latérale de VS Code) pour exécuter ou déboguer chaque test un par un.
 
-## 3. Règle d'or avec l'IA
+## 4. Règle d'or avec l'IA
 
 Vous avez le droit de poser des questions à une IA (pour comprendre une erreur ou une syntaxe), **mais tout code écrit dans vos fichiers doit pouvoir être expliqué ligne par ligne à l'oral**. Ne copiez jamais du code que vous ne comprenez pas.

@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup environnement (pixi + uv)",
+      "type": "shell",
+      "command": "pixi run setup",
+      "problemMatcher": []
+    },
+    {
+      "label": "Lancer tous les tests (pytest)",
+      "type": "shell",
+      "command": "pixi run test",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Tester le fichier ouvert (pytest)",
+      "type": "shell",
+      "command": "pixi run uv run pytest \"${file}\"",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Vérifier le style du code (ruff)",
+      "type": "shell",
+      "command": "pixi run lint",
+      "problemMatcher": []
+    }
+  ]
+}

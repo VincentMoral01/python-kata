@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "renan-r-santos.pixi-code",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "charliermarsh.ruff"
+  ]
+}

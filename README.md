@@ -2,6 +2,8 @@
 
 Bienvenue ! Ce dépôt contient les exercices pratiques (*katas*) pour découvrir la programmation en Python avec des outils professionnels.
 
+> **Pour débuter en Python :** [Apprenez les bases du langage Python (OpenClassrooms)](https://openclassrooms.com/fr/courses/7168871-apprenez-les-bases-du-langage-python) — cours gratuit en français pour découvrir les variables, conditions, boucles et fonctions.
+
 ## 1. Installer l'environnement (une seule fois)
 
 1. Installer **VS Code** et **Git** sur Ubuntu :
@@ -15,15 +17,15 @@ Bienvenue ! Ce dépôt contient les exercices pratiques (*katas*) pour découvri
    *(Fermer puis rouvrir le terminal après l'installation.)*
 3. Cloner ce dépôt et installer les dépendances Python :
    ```bash
-   git clone <URL_DU_DEPOT_GITHUB>
-   cd stage-3eme-python
+   git clone https://github.com/VincentMoral01/python-kata.git
+   cd python-kata
    pixi run setup
    ```
 4. Ouvrir le dossier dans VS Code :
    ```bash
    code .
    ```
-   Quand VS Code propose d'installer les **extensions recommandées**, cliquer sur **Installer**.
+   Quand VS Code propose d'installer les **extensions recommandées**, cliquer sur **Installer** (si la notification disparaît, ouvrir l'onglet Extensions avec `Ctrl + Shift + X` et taper `@recommended`).
 
 > **Astuce lecture :** pour afficher un fichier `.md` (comme celui-ci) de façon lisible dans VS Code, appuyer sur `Ctrl + Shift + V`.
 

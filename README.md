@@ -4,10 +4,10 @@ Bienvenue ! Ce dépôt contient les exercices pratiques (*katas*) pour découvri
 
 > **Pour débuter en Python :** [Un zeste de Python (Zeste de Savoir)](https://zestedesavoir.com/tutoriels/2514/un-zeste-de-python/) — cours gratuit en français, **sans inscription**.
 > À lire avant les katas (inutile de suivre le chapitre *Installation*, votre environnement est déjà prêt) :
-> - **Partie 1 (chapitres 3–4)** : utiliser l'interpréteur `python` et exécuter un fichier.
-> - **Partie 2** : variables, types et interactions (`print`, `input`).
-> - **Partie 3** : conditions (`if`/`elif`/`else`), listes, boucles `for` et `while`.
-> - **Partie 5 (chapitres 1–3)** : fonctions (`def`, paramètres, `return`).
+> - **Premiers pas avec Python** : *Prise en main de l'interpréteur*, *Écrire du code dans des fichiers*
+> - **Manipuler des données** : *Retour sur la calculatrice*, *Des variables pour sauvegarder nos résultats*, *Manipuler du texte*, *Interactions*
+> - **Des programmes moins déterminés** : *Les conditions (if/elif/else)*, *Expressions booléennes*, *Les listes*, *Itérer sur nos listes avec des boucles for*, *Boucler sur une condition (while)*
+> - **Les fonctions** : *Des fonctions pour factoriser*, *Fonctions paramétrées*, *Retours de fonctions*
 
 ## 1. Installer l'environnement (une seule fois)
 

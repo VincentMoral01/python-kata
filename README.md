@@ -40,6 +40,7 @@ Commandes utiles dans le terminal (ou via le menu *Terminal → Exécuter la tâ
 - Lancer tous les tests : `pixi run test`
 - Vérifier le style du code : `pixi run lint`
 - Exécuter ou déboguer un fichier : ouvrir le fichier `.py` et appuyer sur `F5`.
+- Lancer ou déboguer les tests visuellement : ouvrir le panneau **Testing** (icône fiole dans la barre latérale de VS Code) pour exécuter ou déboguer chaque test un par un.
 
 ## 3. Règle d'or avec l'IA
 

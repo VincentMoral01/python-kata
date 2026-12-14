@@ -2,7 +2,7 @@
 
 Bienvenue ! Ce dépôt contient les exercices pratiques (*katas*) pour découvrir la programmation en Python avec des outils professionnels.
 
-> **Pour débuter en Python :** [Apprenez les bases du langage Python (OpenClassrooms)](https://openclassrooms.com/fr/courses/7168871-apprenez-les-bases-du-langage-python) — cours gratuit en français pour découvrir les variables, conditions, boucles et fonctions.
+> **Pour débuter en Python :** [Apprenez les bases du langage Python (OpenClassrooms)](https://openclassrooms.com/fr/courses/7168871-apprenez-les-bases-du-langage-python) — cours gratuit en français. Suivre **uniquement les parties 1 et 2** (variables, conditions, boucles et fonctions ; la partie 3 est optionnelle et n'est pas nécessaire pour les katas).
 
 ## 1. Installer l'environnement (une seule fois)
 

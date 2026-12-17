@@ -56,6 +56,10 @@ Commandes utiles dans le terminal (ou via le menu *Terminal → Exécuter la tâ
 - Exécuter ou déboguer un fichier : ouvrir le fichier `.py` et appuyer sur `F5`.
 - Lancer ou déboguer les tests visuellement : ouvrir le panneau **Testing** (icône fiole dans la barre latérale de VS Code) pour exécuter ou déboguer chaque test un par un.
 
-## 4. Règle d'or avec l'IA
+## 4. Atelier simulation (QGroundControl)
+
+Un atelier dédié pour découvrir le pilotage en simulation : [Plan de vol au-dessus de Grenoble](./ateliers/simulation_grenoble/README.md).
+
+## 5. Règle d'or avec l'IA
 
 Vous avez le droit de poser des questions à une IA (pour comprendre une erreur ou une syntaxe), **mais tout code écrit dans vos fichiers doit pouvoir être expliqué ligne par ligne à l'oral**. Ne copiez jamais du code que vous ne comprenez pas.
